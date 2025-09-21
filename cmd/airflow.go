@@ -200,7 +200,7 @@ func newAirflowInitCmd() *cobra.Command {
 func newAirflowUpgradeTestCmd(platformCoreClient astroplatformcore.CoreClient) *cobra.Command {
 	cmd := &cobra.Command{
 		Use:     "upgrade-test",
-		Short:   "Run tests to see if your environment and DAGs are compatible with a new version of Airflow or Astro Runtime. This test will produce a series of reports where you can see the test results.",
+		Short:   "Run tests to confirm your environment and DAGs are compatible with the new Airflow or Astro Runtime. Review the reports for results.",
 		Long:    "Run tests to see if your environment and DAGs are compatible with a new version of Airflow or Astro Runtime. This test will produce a series of reports where you can see the test results.",
 		PreRunE: EnsureRuntime,
 		RunE: func(cmd *cobra.Command, args []string) error {
@@ -386,7 +386,7 @@ func newAirflowParseCmd() *cobra.Command {
 func newAirflowBashCmd() *cobra.Command {
 	cmd := &cobra.Command{
 		Use:     "bash",
-		Short:   "Exec into a running an Airflow container",
+		Short:   "Exec into a running Airflow container",
 		Long:    "Use this command to exec into a container to run bash commands",
 		Args:    cobra.MaximumNArgs(1),
 		PreRunE: EnsureRuntime,
